@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://henryzhangpku.github.io/awesome-rattle-finance/sitemap.xml
