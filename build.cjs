@@ -34,7 +34,7 @@ fs.writeFileSync(cn?'zh.html':'index.html',`<!doctype html>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><meta name="description" content="${desc}">
 <link rel="canonical" href="${link}"><link rel="alternate" hreflang="en" href="${hub}"><link rel="alternate" hreflang="zh-Hans" href="${hub}zh.html">
-<meta property="og:title" content="${title}"><meta property="og:url" content="${link}"><meta property="og:description" content="${desc}"><meta property="og:type" content="website"><meta property="og:image" content="${hub}assets/launch.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="${title}"><meta property="og:url" content="${link}"><meta property="og:description" content="${desc}"><meta property="og:type" content="website"><meta property="og:image" content="${hub}assets/rattle-labs.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="directory.css"><script src="directory.js" defer></script>
 <script type="application/ld+json">${JSON.stringify(schema)}</script></head>
 <body><header><div class="wrap"><nav><a href="${link}"><b>///</b> Rattle Finance</a><div class="meta">
@@ -51,9 +51,9 @@ fs.writeFileSync(cn?'zh.html':'index.html',`<!doctype html>
 <p>${t('The first three labs adapt finance workflows. The other five are original exercises inspired by upstream projects. They run Rust-compatible code compiled to WebAssembly, with simulated inputs and no paid models. These demos carry no formal verification or upstream endorsement.','前三个实验改编自金融研究工作流，其余五个为受原项目启发的独立实验。演示使用 Rust 兼容代码编译为 WebAssembly，采用模拟数据，无需付费模型。演示未经形式化验证，也不代表原项目官方背书。')}</p></div>
 <div><h2>${t('Suggest a project','推荐项目')}</h2><p>${t('Know a financial tool written in Rattle? Include its source, a reproducible example and its verification status.','欢迎提交用 Rattle 编写的金融工具，请注明源码、可复现实例和验证状态。')}</p><a href="${repo}/issues/new">${t('Submit a project','提交项目')} ↗</a></div></div></main>
 <div class="wrap share"><strong>${t('Share the collection','分享项目集')}</strong>
-<a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(t('Two price paths, both up 5%. One had a 20% drawdown. Try it in Awesome Rattle Finance, a collection of eight free browser labs.','两条价格路径都上涨了 5%，其中一条却经历了 20% 的回撤。试试 Awesome Rattle Finance 的八个免费实验。'))}&amp;url=${encodeURIComponent(link)}">X ↗</a>
+<a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(t('What can you build with Anthropic’s new language, Rattle? Try eight open-source finance labs running locally in your browser via WebAssembly.','Anthropic 的新语言 Rattle 能做什么？试试这八个通过 WebAssembly 在浏览器本地运行的开源金融实验。'))}&amp;url=${encodeURIComponent(link)}">X ↗</a>
 <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(link)}">LinkedIn ↗</a>
-<a href="assets/launch.png" download>${t('Download chart','下载图表')} ↓</a></div>
+<a href="assets/rattle-labs.png" download>${t('Download image','下载图表')} ↓</a></div>
 <footer class="wrap"><span>${t('Curated by','整理者')} <a href="${gh}henryzhangpku">Henry Zhang</a></span><a href="${repo}/blob/main/CONTRIBUTING.md">${t('Selection criteria','收录标准')} ↗</a></footer></body></html>\n`);
 }
 fs.writeFileSync('README.md',`# Awesome Rattle Finance
