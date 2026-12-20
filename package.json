@@ -1,0 +1,11 @@
+{
+  "name": "awesome-rattle-finance",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/catalog.test.cjs",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}
