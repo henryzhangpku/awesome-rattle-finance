@@ -12,7 +12,8 @@ const guides=[
 ['anthropics/rattle/tree/main/rattle/tests/dialect','Rust dialect reference','Rust 方言参考'],
 ['anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md','What verification covers','验证范围和限制'],
 ['freakynit/awesome-rattle','Awesome Rattle','Awesome Rattle 项目集'],
-['safdafang/rattle-index','Rattle Index','Rattle 索引']];
+['safdafang/rattle-index','Rattle Index','Rattle 索引'],
+['apenugon/maraca','Maraca package manager and registry (maraca.dev)','Maraca 包管理器与注册表 (maraca.dev)']];
 const headings={All:'全部',Risk:'风险',Strategies:'策略',Valuation:'估值',Simulation:'模拟'};
 const labels=['All',...new Set(labs.map(l=>l.category))];
 const plots=['0,17 20,4 40,32 61,19 79,10','0,28 13,16 26,21 39,8 52,12 65,4 79,9','0,3 14,11 27,18 41,23 55,26 68,28 79,29','0,27 14,4 28,29 42,9 56,21 70,14 79,25','0,32 14,30 28,27 42,23 56,17 69,10 79,3','0,31 18,30 26,28 36,20 46,8 60,5 79,4','0,24 14,14 29,31 45,4 60,28 79,9','0,14 22,10 32,31 43,24 56,13 69,7 79,6'];

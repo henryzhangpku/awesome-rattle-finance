@@ -39,6 +39,7 @@ These projects are maintained independently. Check each repository for proof sco
 - [What verification covers](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
 - [Awesome Rattle](https://github.com/freakynit/awesome-rattle)
 - [Rattle Index](https://github.com/safdafang/rattle-index)
+- [Maraca package manager and registry (maraca.dev)](https://github.com/apenugon/maraca)
 
 ## Contribute
 
